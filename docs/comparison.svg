@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" role="img"><title>FrameCheck example based on five synthetic frames per recording</title>
+<rect width="1120" height="640" rx="24" fill="#101722"/>
+<text x="40" y="52" font-family="system-ui,sans-serif" font-size="30" fill="#f3f7ff" font-weight="700">MOBILE FRAMECHECK</text>
+<text x="40" y="82" font-family="system-ui,sans-serif" font-size="17" fill="#c3d0e3" font-weight="400">Godot mobile · offline comparison · synthetic demo data</text>
+<rect x="40" y="110" width="330" height="114" rx="12" fill="#1b293a"/>
+<text x="60" y="140" font-family="system-ui,sans-serif" font-size="14" fill="#9daec7" font-weight="650">AVERAGE FPS</text>
+<text x="60" y="182" font-family="system-ui,sans-serif" font-size="29" fill="#7ce7ba" font-weight="720">50.5 → 65.8</text>
+<text x="60" y="208" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">fps · before → after</text>
+<rect x="390" y="110" width="330" height="114" rx="12" fill="#1b293a"/>
+<text x="410" y="140" font-family="system-ui,sans-serif" font-size="14" fill="#9daec7" font-weight="650">P99 FRAME TIME</text>
+<text x="410" y="182" font-family="system-ui,sans-serif" font-size="29" fill="#7ce7ba" font-weight="720">32.0 → 17.0</text>
+<text x="410" y="208" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">ms · before → after</text>
+<rect x="740" y="110" width="330" height="114" rx="12" fill="#1b293a"/>
+<text x="760" y="140" font-family="system-ui,sans-serif" font-size="14" fill="#9daec7" font-weight="650">OVER BUDGET</text>
+<text x="760" y="182" font-family="system-ui,sans-serif" font-size="29" fill="#7ce7ba" font-weight="720">60.0 → 20.0</text>
+<text x="760" y="208" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">% · before → after</text>
+<rect x="40" y="250" width="1040" height="335" rx="12" fill="#1b293a"/>
+<text x="65" y="285" font-family="system-ui,sans-serif" font-size="15" fill="#f3f7ff" font-weight="700">FRAME DURATION (ms)</text>
+<text x="755" y="285" font-family="system-ui,sans-serif" font-size="15" fill="#f59e74" font-weight="600">● Before</text>
+<text x="885" y="285" font-family="system-ui,sans-serif" font-size="15" fill="#7ce7ba" font-weight="600">● After</text>
+<line x1="110" y1="531.0" x2="1044" y2="531.0" stroke="#33455a" />
+<text x="76" y="536.0" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">0</text>
+<line x1="110" y1="468.0" x2="1044" y2="468.0" stroke="#33455a" />
+<text x="76" y="473.0" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">10</text>
+<line x1="110" y1="405.0" x2="1044" y2="405.0" stroke="#33455a" />
+<text x="76" y="410.0" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">20</text>
+<line x1="110" y1="342.0" x2="1044" y2="342.0" stroke="#33455a" />
+<text x="76" y="347.0" font-family="system-ui,sans-serif" font-size="13" fill="#c3d0e3" font-weight="400">30</text>
+<line x1="110" y1="426.0" x2="1044" y2="426.0" stroke="#e8d488" stroke-dasharray="6 6" />
+<text x="820" y="418.0" font-family="system-ui,sans-serif" font-size="13" fill="#e8d488" font-weight="600">60 FPS budget · 16.7 ms</text>
+<rect x="115" y="430.2" width="52" height="100.8" rx="5" fill="#f59e74"/>
+<rect x="307" y="423.9" width="52" height="107.1" rx="5" fill="#f59e74"/>
+<rect x="499" y="417.6" width="52" height="113.39999999999999" rx="5" fill="#f59e74"/>
+<rect x="691" y="329.4" width="52" height="201.6" rx="5" fill="#f59e74"/>
+<rect x="883" y="430.2" width="52" height="100.8" rx="5" fill="#f59e74"/>
+<rect x="179" y="442.8" width="52" height="88.2" rx="5" fill="#7ce7ba"/>
+<rect x="371" y="436.5" width="52" height="94.5" rx="5" fill="#7ce7ba"/>
+<rect x="563" y="430.2" width="52" height="100.8" rx="5" fill="#7ce7ba"/>
+<rect x="755" y="423.9" width="52" height="107.1" rx="5" fill="#7ce7ba"/>
+<rect x="947" y="442.8" width="52" height="88.2" rx="5" fill="#7ce7ba"/>
+<text x="155" y="556" font-family="system-ui,sans-serif" font-size="12" fill="#c3d0e3" font-weight="400">F1</text>
+<text x="347" y="556" font-family="system-ui,sans-serif" font-size="12" fill="#c3d0e3" font-weight="400">F2</text>
+<text x="539" y="556" font-family="system-ui,sans-serif" font-size="12" fill="#c3d0e3" font-weight="400">F3</text>
+<text x="731" y="556" font-family="system-ui,sans-serif" font-size="12" fill="#c3d0e3" font-weight="400">F4</text>
+<text x="923" y="556" font-family="system-ui,sans-serif" font-size="12" fill="#c3d0e3" font-weight="400">F5</text>
+<text x="40" y="614" font-family="system-ui,sans-serif" font-size="14" fill="#a6b8d1" font-weight="400">Illustration generated from bundled fixtures; not device benchmark results.</text>
+</svg>

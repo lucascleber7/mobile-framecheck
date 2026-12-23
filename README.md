@@ -1,8 +1,23 @@
 # Mobile FrameCheck
 
+**Find frame-time spikes before they become a shipping problem.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![Godot](https://img.shields.io/badge/Godot-4.8-blue)
+
+![Example frame-time comparison generated from synthetic CSV samples](docs/comparison.svg)
+
+![Three-step workflow: record, analyze, compare](docs/workflow.svg)
+
+
 An offline, dependency-free frame-time analyzer for developers testing Godot games on mobile hardware. It is a small initial release, not a performance improvement guarantee.
 
-## Use
+## What is it for?
+
+Average FPS can hide noticeable stutter. FrameCheck shows frame-duration percentiles, worst-frame duration and the share of frames missing your target budget. Compare the same scene before and after a graphics change, then inspect whether the result improves smoothness rather than just averages. This tool helps identify symptoms; it does not diagnose GPU or CPU causes on its own.
+
+## Quick start
+
+Clone or download this repository, then run the examples from the repository root.
 
 Requires Python 3.9+. No cloud API, telemetry or account.
 
@@ -19,6 +34,10 @@ Metrics include average FPS from total elapsed frame time, median, nearest-rank 
 The minimal Godot 4 demo in `godot-demo/` records monotonic elapsed time between `_process` callbacks, skips the warm-up, and writes `user://framecheck.csv` after 300 samples. Use a separate test scene; run the scene on your actual target device for useful results. In a real project, attach the recorder to a node and copy its CSV after recording. The collector measures callback intervals, not isolated GPU rendering time. No data is transmitted. The sample is not integrated into any game.
 
 For reproducible comparisons, use the same build, resolution, graphical settings, scene, path, target FPS, device and thermal conditions. Record several runs and preserve metadata separately; avoid making comparison claims from different workloads.
+
+## Português (Brasil)
+
+O Mobile FrameCheck ajuda desenvolvedores a medir a estabilidade dos quadros em jogos Godot. Grave os tempos com o exemplo GDScript, leve o CSV ao Python e compare antes/depois na mesma cena e aparelho. A imagem acima usa dados de exemplo sintéticos. Não representa um teste real de desempenho do celular.
 
 ## Development status
 

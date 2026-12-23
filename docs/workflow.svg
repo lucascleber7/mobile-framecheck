@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img">
+<title>Capture, analyze, compare</title>
+<rect width="1120" height="220" rx="24" fill="#101722"/>
+<g font-family="system-ui,sans-serif">
+<g fill="#1b293a"><rect x="30" y="32" width="322" height="155" rx="15"/><rect x="399" y="32" width="322" height="155" rx="15"/><rect x="768" y="32" width="322" height="155" rx="15"/></g>
+<g font-weight="700" font-size="19" fill="#7ce7ba"><text x="50" y="73">01  RECORD</text><text x="419" y="73">02  ANALYZE</text><text x="788" y="73">03  COMPARE</text></g>
+<g font-size="24" font-weight="650" fill="#f3f7ff"><text x="50" y="111">Godot → CSV</text><text x="419" y="111">Python → JSON</text><text x="788" y="111">Before / after</text></g>
+<g font-size="15" fill="#c3d0e3"><text x="50" y="139">Capture frame times locally</text><text x="419" y="139">Find slow frames and spikes</text><text x="788" y="139">Check improvements objectively</text><text x="50" y="163">No telemetry</text><text x="419" y="163">No API key</text><text x="788" y="163">Same device and workload</text></g>
+<g fill="#7ce7ba" font-size="27"><text x="361" y="119">→</text><text x="730" y="119">→</text></g>
+</g></svg>
